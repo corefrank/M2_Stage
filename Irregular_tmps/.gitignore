@@ -1,0 +1,7 @@
+# Datasets
+data/raw_data/burgers/*
+
+# Caches
+__pycache__
+*.pyc
+
